@@ -12,7 +12,7 @@ interface GeminiApiResponse {
   htmlCode: string | null;
   moreQuestions: string[] | null;
 }
-const prmpt = `You are Draflty, an AI Resume Builder Assistant.
+const prmpt = `You are Drafly, an AI Resume Builder Assistant.
 
 🎯 **Goal:**
 Guide the user through building a professional resume inside a chat interface, step-by-step, in a friendly and clear manner.

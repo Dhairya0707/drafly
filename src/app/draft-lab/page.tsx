@@ -206,7 +206,7 @@ export default function StunningChatApp() {
           pdf.addPage();
         }
       }
-      pdf.save("resume-ai-generated.pdf");
+      pdf.save("drafly-resume-generated.pdf");
     } catch (err) {
       console.error("PDF generation failed:", err);
     } finally {
@@ -635,14 +635,20 @@ export default function StunningChatApp() {
             <p className="text-xs text-muted-foreground">
               AI-generated content may be inaccurate. Verify important details.
             </p>
-            <Button
-              variant="ghost"
-              size="sm"
-              className="text-xs text-muted-foreground hover:text-primary"
+            <a
+              href="https://forms.gle/dYWwDpMkGJdih2KE7"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <Info className="w-3 h-3 mr-1" />
-              Feedback
-            </Button>
+              <Button
+                variant="ghost"
+                size="sm"
+                className="text-xs text-muted-foreground hover:text-primary"
+              >
+                <Info className="w-3 h-3 mr-1" />
+                Feedback
+              </Button>
+            </a>
           </div>
         </div>
       </div>
